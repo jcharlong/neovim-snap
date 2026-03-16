@@ -26,7 +26,6 @@ apps:
     command-chain:
       - bin/nvim-wrapper
     environment:
-      HOME: /home/$USER
       VIM: $SNAP/usr/share/nvim
       VIMRUNTIME: $SNAP/usr/share/nvim/runtime
     desktop: usr/share/applications/nvim.desktop
